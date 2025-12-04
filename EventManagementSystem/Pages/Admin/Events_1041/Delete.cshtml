@@ -1,0 +1,46 @@
+﻿@page
+@model EventManagementSystem.Pages.Admin.Events_1041.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete";
+}
+
+<h1>Delete</h1>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>_1041_Event</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model._1041_Event.FullName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model._1041_Event.FullName)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model._1041_Event.Email)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model._1041_Event.Email)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model._1041_Event.EventId)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model._1041_Event.EventId)
+        </dd>
+        <dt class="col-sm-2">
+            @Html.DisplayNameFor(model => model._1041_Event.IsCheckedIn)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model._1041_Event.IsCheckedIn)
+        </dd>
+    </dl>
+    
+    <form method="post">
+        <input type="hidden" asp-for="_1041_Event.Id" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-page="./Index">Back to List</a>
+    </form>
+</div>

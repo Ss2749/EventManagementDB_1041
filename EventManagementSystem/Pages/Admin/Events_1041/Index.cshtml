@@ -1,0 +1,54 @@
+﻿@page
+@model EventManagementSystem.Pages.Admin.Events_1041.IndexModel
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model._1041_Event[0].FullName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model._1041_Event[0].Email)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model._1041_Event[0].EventId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model._1041_Event[0].IsCheckedIn)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model._1041_Event) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FullName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Email)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EventId)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsCheckedIn)
+            </td>
+            <td>
+                <a asp-page="./Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-page="./Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-page="./Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

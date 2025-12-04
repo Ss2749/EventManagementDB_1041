@@ -1,0 +1,16 @@
+﻿@page
+@model EventManagementSystem.Pages._1041_EventListModel
+@{
+	ViewData["Title"] = "Event List";
+}
+<h1>Upcoming Events</h1>
+
+<p>Current Date and Time: **@DateTime.Now**</p>
+
+<h2>Event Titles</h2>
+<ul>
+    @foreach (var eventTitle in Model.EventTitles)
+    {
+        <li>@eventTitle</li>
+    }
+</ul>

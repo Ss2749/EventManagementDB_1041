@@ -1,0 +1,50 @@
+﻿@page
+@model EventManagementSystem.Pages.Admin.Venues_1041.EditModel
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>_1041_Venue</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="_1041_Venue.Id" />
+            <div class="form-group">
+                <label asp-for="_1041_Venue.Name" class="control-label"></label>
+                <input asp-for="_1041_Venue.Name" class="form-control" />
+                <span asp-validation-for="_1041_Venue.Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="_1041_Venue.Capacity" class="control-label"></label>
+                <input asp-for="_1041_Venue.Capacity" class="form-control" />
+                <span asp-validation-for="_1041_Venue.Capacity" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="_1041_Venue.HasParking" /> @Html.DisplayNameFor(model => model._1041_Venue.HasParking)
+                </label>
+            </div>
+            <div class="form-group">
+                <label asp-for="_1041_Venue.ContactEmail" class="control-label"></label>
+                <input asp-for="_1041_Venue.ContactEmail" class="form-control" />
+                <span asp-validation-for="_1041_Venue.ContactEmail" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="./Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
